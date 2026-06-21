@@ -1,4 +1,4 @@
-const API_BASE_URL = 'https://internship-backend-project.vercel.app/'; // Change to 5000 for backend
+const API_BASE_URL = 'https://internship-backend-project.vercel.app'; // Change to 5000 for backend
 
 export const api = {
   // Register user
